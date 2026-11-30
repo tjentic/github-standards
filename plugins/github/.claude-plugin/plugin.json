@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "github",
+  "description": "Apply the selected GitHub conventions when reading or writing issues, pull requests, reviews and comments.",
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "skills": [
+    "./skills/conventions/"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "github-actions",
+  "description": "Apply the selected GitHub Actions conventions when writing or reviewing a workflow.",
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "skills": [
+    "./skills/conventions/"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "description": "Apply the selected GitHub Actions conventions when writing or reviewing a workflow.",
+  "name": "github-actions",
+  "skills": [
+    "./skills/conventions/"
+  ]
+}

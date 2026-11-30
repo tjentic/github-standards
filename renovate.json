@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>tjentic/renovate-config"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Tool versions in the reusable workflow, marked with a renovate comment",
+      "managerFilePatterns": ["/^\\.github/workflows/check-workflows\\.yml$/"],
+      "matchStrings": [
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\n\\s+[A-Z_]+: (?<currentValue>\\S+)"
+      ]
+    }
+  ]
+}

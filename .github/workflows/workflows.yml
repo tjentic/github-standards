@@ -1,0 +1,11 @@
+name: Workflows
+on: [push, pull_request, merge_group]
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  workflows:
+    name: Check workflows
+    uses: ./.github/workflows/check-workflows.yml

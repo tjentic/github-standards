@@ -8,7 +8,9 @@ each plugin's manifests list its skill folders. Give every rule its reason and a
 `Source:` that links the file it came from, at a pinned commit.
 
 A step a program can do the same way every time is TJentic's code or a script,
-not a skill. Leave it out and record it in the README's list of gaps.
+not a skill. Leave it out of the skills and record it in TJentic's migration plan.
+Creating and merging pull requests is TJentic's code. What a pull-request
+description contains stays in dev-standards.
 
 CI runs plugin-template's check, pinned in `.github/workflows/skills.yml`. To run
 it locally, check out plugin-template at that commit and run this from there:
