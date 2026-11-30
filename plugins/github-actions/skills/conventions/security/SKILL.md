@@ -15,7 +15,7 @@ Owns token permissions, action pinning, credentials, untrusted input and cloud s
   yourself. Why: a token that can do less does less harm when a step is compromised. Source: [TJ Agents
   `security` contract](https://github.com/tj-agents/github-actions/blob/9c5bd2db704a5790e4fe8642a04b0b9239280442/.agents/github-actions/contract/security/SKILL.md); GitHub Actions secure-use reference.
 - Pin every `uses:` of a remote action or reusable workflow to a full commit SHA with a trailing
-  `# vX.Y.Z` comment, never a branch or tag. Local `./` actions are exempt. Let Renovate move the pins. Why: a
+  `# vX.Y.Z` comment, never a branch or tag. Local `./` actions are exempt. Dependabot's `github-actions` ecosystem moves the pins. Why: a
   moved tag ran attacker code in the tj-actions/changed-files compromise. zizmor `unpinned-uses` flags a
   missing pin; review the version comment yourself. Source: [TJ Agents `security`
   contract](https://github.com/tj-agents/github-actions/blob/9c5bd2db704a5790e4fe8642a04b0b9239280442/.agents/github-actions/contract/security/SKILL.md); GitHub changelog, 2025-08-15 (SHA-pinning policy).

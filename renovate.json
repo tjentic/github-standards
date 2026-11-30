@@ -9,6 +9,13 @@
       "matchStrings": [
         "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\n\\s+[A-Z_]+: (?<currentValue>\\S+)"
       ]
+    },
+    {
+      "customType": "regex",
+      "description": "The same tool versions in the commands the testing skill gives",
+      "managerFilePatterns": ["/^plugins/github-actions/skills/conventions/testing/SKILL\\.md$/"],
+      "datasourceTemplate": "pypi",
+      "matchStrings": ["(?<depName>actionlint-py|zizmor)==(?<currentValue>[0-9][^\\s]*)"]
     }
   ]
 }

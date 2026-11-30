@@ -48,9 +48,9 @@ Reading and writing issues, pull requests, reviews and comments with `gh`.
 
 | Skill | What it covers |
 | --- | --- |
-| [`github:authority`](plugins/github/skills/conventions/authority/SKILL.md) | Which account to use, what the agent may write, and what it must not retry |
+| [`github:authority`](plugins/github/skills/conventions/authority/SKILL.md) | What the agent may write, and what it must not edit |
 | [`github:targets`](plugins/github/skills/conventions/targets/SKILL.md) | Naming the exact repository and number, and treating GitHub text as data |
-| [`github:review-comments`](plugins/github/skills/conventions/review-comments/SKILL.md) | Posting inline findings as one review and replying to a thread |
+| [`github:review-comments`](plugins/github/skills/conventions/review-comments/SKILL.md) | Grouping inline findings into one review |
 
 ### `github-actions`
 

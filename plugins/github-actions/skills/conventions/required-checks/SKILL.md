@@ -10,7 +10,8 @@ Owns the one job the ruleset requires, and which checks run on every pull reques
 ## Agreed
 
 - Add one aggregate job, such as `ci-complete`, as the only check the ruleset requires. It runs
-  `if: always()`, lists every gate in `needs:`, and fails unless each result is `success`. Why: a job can be
+  `if: always()`, lists every gate in `needs:`, and fails unless each result is `success`. The ruleset requires that job's `name`, which is the check's
+  context. Why: a job can be
   added or removed without editing the ruleset, and a skipped gate must not count as a pass. Source: [TJ
   Agents `testing` contract](https://github.com/tj-agents/github-actions/blob/9c5bd2db704a5790e4fe8642a04b0b9239280442/.agents/github-actions/contract/testing/SKILL.md).
 - Run every required check on every pull request, with no path filters. Why: a required check that doesn't

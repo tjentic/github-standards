@@ -24,8 +24,8 @@ Owns validating workflow files, the layout of test jobs and the artifacts they u
   contract](https://github.com/tj-agents/github-actions/blob/9c5bd2db704a5790e4fe8642a04b0b9239280442/.agents/github-actions/contract/testing/SKILL.md) ("exact baselines with reasons").
 
 ```sh
-uvx --from actionlint-py actionlint
-uvx zizmor --persona pedantic .
+uvx --from actionlint-py==1.7.12.25 actionlint
+uvx zizmor==1.33.1 --persona pedantic .
 ```
 
 ## Check

@@ -27,6 +27,7 @@ jobs:
   unit-tests:
     name: Run unit tests
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Run checks
         run: |
