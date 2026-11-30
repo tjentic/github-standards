@@ -1,0 +1,9 @@
+rules:
+  # plugin-template publishes no tags, so its pin is a commit on its main branch.
+  stale-action-refs:
+    ignore:
+      - ci.yml
+  # actionlint rejects the dedicated `$/` syntax for a workflow in the same repository.
+  self-repository:
+    ignore:
+      - ci.yml
