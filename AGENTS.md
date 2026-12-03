@@ -4,8 +4,8 @@ Read [README.md](README.md). Write each convention in full in the skill that
 applies it, `plugins/<plugin>/skills/conventions/<name>/SKILL.md`, with its checks
 after the rule. A procedure that needs judgement goes in `skills/tasks/<name>/`
 beside it. The `github` and `github-actions` plugins live under `plugins/`, and
-each plugin's manifests list its skill folders. Give every rule its reason and a
-`Source:` that links the file it came from, at a pinned commit.
+each plugin's manifests list its skill folders. Write each rule as
+[template:writing](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/writing/SKILL.md) says.
 
 A step a program can do the same way every time is TJentic's code or a script,
 not a skill. Leave it out of the skills and record it in TJentic's migration plan.
