@@ -7,9 +7,9 @@ description: Use when choosing which action or reusable workflow a workflow shou
 
 Owns which actions and reusable workflows a workflow depends on.
 
-- Prefer a first-party `actions/*` action, then the vendor's own action, such as `azure/*`, `docker/*` or `hashicorp/*`. A community action needs a stated reason.
-- Prefer a short script over an action that does one small thing. Use `actions/github-script` for GitHub API calls.
+- Prefer a first-party `actions/*` action, then the vendor's own, such as `azure/*`, `docker/*` or `hashicorp/*`. Record a reason for a community action.
+- Write a short script in place of an action that does one small thing, and use `actions/github-script` for GitHub API calls.
 
 ## Check
 
-For each `uses:` that isn't first-party or the vendor's, check that a reason is recorded and that no short script would do.
+For each `uses:` that isn't first-party or the vendor's, check that a reason is recorded and no short script would do.

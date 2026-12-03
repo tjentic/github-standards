@@ -7,10 +7,10 @@ description: Use when choosing a workflow's runner, where it gets toolchain vers
 
 Owns runners, toolchain versions and caching.
 
-- Run jobs on GitHub-hosted `ubuntu-latest` by default. A matrix adds `windows-latest` only for a cross-platform product.
-- Take toolchain versions from files in the repository, such as `global-json-file`, `node-version-file` or `packageManager`, from the file itself, so the YAML repeats no number. Pin Terraform's version exactly.
-- Cache dependencies with the setup action's built-in `cache:`. Use `actions/cache` only for what the setup actions cannot cache.
+- Run jobs on GitHub-hosted `ubuntu-latest`. Add `windows-latest` in a matrix only for a cross-platform product.
+- Read toolchain versions from the repository's own files, through options such as `global-json-file`, `node-version-file` or `packageManager`, so the YAML holds no version number. Pin Terraform's version exactly.
+- Cache dependencies with the setup action's built-in `cache:`, and with `actions/cache` only what the setup actions can't cache.
 
 ## Check
 
-For each job, check its runner, that no version number is repeated from a repository file, and that caching uses the setup action's own option.
+For each job, check its runner, that no version is repeated from a repository file, and that caching uses the setup action's option.
