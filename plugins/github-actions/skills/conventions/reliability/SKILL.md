@@ -7,17 +7,11 @@ description: Use when writing or reviewing a workflow for concurrency, cancellat
 
 Owns concurrency, cancellation, timeouts and how a failure is reported.
 
-- Every workflow sets `concurrency:`. A verification workflow groups on `${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}` with `cancel-in-progress: true`. A deploy, apply or teardown uses one fixed group per environment with `cancel-in-progress: false`, and a teardown shares its preview's group.
-- A workflow that can cancel runs holding infrastructure state has an `if: cancelled()` job that releases the lock they leave behind.
-- Every job that runs steps sets `timeout-minutes`. A job that calls a reusable workflow sets it inside the called workflow, because GitHub doesn't accept that key on the calling job.
-- A job that depends on a deploy runs under `if: ${{ !cancelled() && needs.<job>.result == 'success' }}`.
-- Report a failure with an `::error file=…::` annotation so it points at its cause.
-
-```yaml
-concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
-```
+- Set `concurrency:` on every workflow. Group a verification workflow on `${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}` with `cancel-in-progress: true`. Give deploys, applies and teardowns one fixed group per environment with `cancel-in-progress: false`, a teardown sharing its preview's group.
+- Where a workflow can cancel runs holding infrastructure state, add an `if: cancelled()` job that releases the lock they leave.
+- Set `timeout-minutes` on every job that runs steps; for a job calling a reusable workflow, set it inside the called workflow.
+- Run a job that depends on a deploy under `if: ${{ !cancelled() && needs.<job>.result == 'success' }}`.
+- Report a failure with an `::error file=…::` annotation pointing at its cause.
 
 ## Check
 

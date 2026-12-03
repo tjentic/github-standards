@@ -5,9 +5,9 @@ description: Use when posting inline review findings on a pull request.
 
 # Review comments
 
-Owns how findings are grouped when they are posted on a pull request. What a finding says and how severe it is belongs to review.
+Owns how findings are grouped when posted on a pull request; what a finding says and its severity belong to review.
 
-- Post related inline findings as one review. A single finding uses the same call with one comment.
+Post related inline findings as one review, and a single finding with the same call and one comment.
 
 ## Check
 

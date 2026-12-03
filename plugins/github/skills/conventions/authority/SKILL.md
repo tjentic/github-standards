@@ -7,8 +7,8 @@ description: Use when running gh to read or change issues, pull requests, review
 
 Owns what the agent may write on GitHub.
 
-- Reading needs no authority. A comment, review, label, close or any other write needs the current conversation's authority for that target and that effect. A request to review does not authorize posting the review.
-- Edit or delete an existing comment only when asked to.
+- Read freely. Write a comment, review, label, close or anything else only with the current conversation's authority for that target and effect; a request to review authorizes the review, not posting it.
+- Edit or delete an existing comment only when asked.
 
 ## Check
 

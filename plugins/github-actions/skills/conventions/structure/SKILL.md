@@ -7,9 +7,9 @@ description: Use when deciding which workflow files a repository has, or whether
 
 Owns which workflow files a repository has and how shared steps are reused.
 
-- A library, tool or plugin has `ci.yml` and, if it publishes, `release.yml`.
-- Share a step sequence that repeats across jobs as a composite action at `.github/actions/<kebab-name>/action.yml`. Share a whole job that several callers reuse as a reusable workflow (`on: workflow_call`), named `<verb>-<object>.yml`.
-- Use a composite action where the caller's job name must stay the check's name, because a job that calls a reusable workflow reports its check as `<caller> / <called>`.
+- Give a library, tool or plugin `ci.yml`, and `release.yml` if it publishes.
+- Share a step sequence repeated across jobs as a composite action at `.github/actions/<kebab-name>/action.yml`, and a whole job several callers reuse as a reusable workflow (`on: workflow_call`) named `<verb>-<object>.yml`.
+- Use a composite action where the check must keep the caller's job name; a reusable workflow's check is named `<caller> / <called>`.
 
 ## Check
 
