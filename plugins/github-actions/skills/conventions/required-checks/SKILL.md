@@ -7,7 +7,7 @@ description: Use when adding, renaming or removing a CI job, or choosing which c
 
 Owns the one job the ruleset requires, and which checks run on every pull request.
 
-- Make one aggregate job, such as `ci-complete`, the only check the ruleset requires, by its `name`. It runs `if: always()`, lists every gate in `needs:`, and fails unless each result is `success`.
+- Make one aggregate job, such as `ci-complete`, the only check the ruleset requires, by its `name`, the check's context. It runs `if: always()`, lists every gate in `needs:`, and fails unless each result is `success`.
 - Run every required check on every pull request, unfiltered by path.
 
 ## Check
