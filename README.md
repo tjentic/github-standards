@@ -60,7 +60,7 @@ Writing and reviewing workflows under `.github/`.
 | --- | --- |
 | [`github-actions:security`](plugins/github-actions/skills/conventions/security/SKILL.md) | Token permissions, pinning, credentials, untrusted input and cloud sign-in |
 | [`github-actions:reliability`](plugins/github-actions/skills/conventions/reliability/SKILL.md) | Concurrency, cancellation, timeouts and failure reports |
-| [`github-actions:required-checks`](plugins/github-actions/skills/conventions/required-checks/SKILL.md) | The one aggregate job a ruleset requires |
+| [`github-actions:required-checks`](plugins/github-actions/skills/conventions/required-checks/SKILL.md) | The one aggregate job a ruleset requires, and which jobs a change skips |
 | [`github-actions:testing`](plugins/github-actions/skills/conventions/testing/SKILL.md) | Validating workflows, test job layout and artifacts |
 | [`github-actions:style`](plugins/github-actions/skills/conventions/style/SKILL.md) | Names, casing, `run` blocks and comments |
 | [`github-actions:build`](plugins/github-actions/skills/conventions/build/SKILL.md) | Runners, toolchain versions and caching |
