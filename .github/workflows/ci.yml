@@ -16,7 +16,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check the plugins
-        uses: tjentic/plugin-template@0f2f8341131a9944ee6016e840a67cf26848cdea
+        uses: tjentic/plugin-template@fc24b2ff4ce1791a31762d05dfcc6d2294e455e3
   workflows:
     name: Check workflows
     uses: ./.github/workflows/check-workflows.yml
