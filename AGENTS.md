@@ -12,7 +12,7 @@ not a skill. Leave it out of the skills and record it in TJentic's migration pla
 Creating and merging pull requests is TJentic's code. What a pull-request
 description contains stays in dev-standards.
 
-CI runs plugin-template's check, pinned in `.github/workflows/skills.yml`. To run
+CI runs plugin-template's check, pinned in `.github/workflows/ci.yml`. To run
 it locally, check out plugin-template at that commit and run this from there:
 
 ```sh
