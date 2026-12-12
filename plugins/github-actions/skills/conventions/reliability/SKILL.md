@@ -1,6 +1,6 @@
 ---
 name: reliability
-description: Use when writing or reviewing a GitHub Actions workflow's concurrency, cancellation, timeouts, job conditions or failure reporting.
+description: Use when adding a GitHub Actions workflow or job, or writing or reviewing its concurrency, cancellation, timeouts, job conditions or failure reporting.
 ---
 
 # GitHub Actions reliability

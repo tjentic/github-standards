@@ -1,6 +1,6 @@
 ---
 name: build
-description: Use when writing or changing a GitHub Actions job's runs-on, setup actions, toolchain versions or caching.
+description: Use when writing, changing or reviewing a GitHub Actions job's runs-on, setup actions, toolchain versions or caching.
 ---
 
 # GitHub Actions build

@@ -1,6 +1,6 @@
 ---
 name: style
-description: "Use when writing or editing any GitHub Actions workflow: naming workflows, jobs, steps, inputs or variables, or writing a run: block or YAML comment."
+description: "Use when writing, editing or reviewing any GitHub Actions workflow or action: naming workflows, jobs, steps, inputs or variables, or writing a run: block or YAML comment."
 ---
 
 # GitHub Actions style

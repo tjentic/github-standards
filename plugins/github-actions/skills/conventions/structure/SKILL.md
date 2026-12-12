@@ -1,6 +1,6 @@
 ---
 name: structure
-description: Use when adding, splitting or removing a workflow file in .github/workflows, or sharing steps as a composite action or reusable workflow.
+description: Use when adding, renaming, splitting, removing or reviewing a workflow file in .github/workflows, or sharing steps as a composite action or reusable workflow.
 ---
 
 # Workflow structure
