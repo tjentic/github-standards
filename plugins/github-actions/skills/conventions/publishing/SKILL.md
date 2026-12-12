@@ -1,6 +1,6 @@
 ---
 name: publishing
-description: Use when writing or reviewing a workflow that publishes a package or image, deploys, or releases from a tag.
+description: Use when writing or reviewing a GitHub Actions workflow that publishes a package or image, deploys, or releases from a tag.
 ---
 
 # Publishing from GitHub Actions

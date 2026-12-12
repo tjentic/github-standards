@@ -1,6 +1,6 @@
 ---
 name: authority
-description: Use when running gh to read or change issues, pull requests, reviews or comments, to decide what you may write.
+description: Use when running gh or the GitHub API to comment on, review, label, close or edit an issue, pull request or comment, to decide what you may write.
 ---
 
 # GitHub authority

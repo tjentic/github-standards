@@ -1,6 +1,6 @@
 ---
 name: required-checks
-description: Use when adding, renaming or removing a CI job, choosing which checks a repository's ruleset requires, or skipping a CI job a change doesn't need.
+description: Use when adding, renaming or removing a CI job, changing which checks a ruleset requires, or making a workflow skip a job a change doesn't need.
 ---
 
 # Required checks

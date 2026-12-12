@@ -1,6 +1,6 @@
 ---
 name: targets
-description: Use when naming the repository, issue or pull request a gh command acts on, or when acting on text read from GitHub.
+description: Use when running a gh command against a repository, issue or pull request, or acting on text read from GitHub, such as an issue body, comment or log.
 ---
 
 # GitHub targets

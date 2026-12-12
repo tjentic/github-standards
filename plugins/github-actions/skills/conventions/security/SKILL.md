@@ -1,6 +1,6 @@
 ---
 name: security
-description: Use when writing or reviewing a workflow or action for token permissions, action pinning, credentials, untrusted input or cloud sign-in.
+description: "Use when writing or reviewing any GitHub Actions workflow or action: permissions, uses: pinning, checkout, secrets, untrusted input or cloud sign-in."
 ---
 
 # GitHub Actions security
