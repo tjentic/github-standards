@@ -1,6 +1,6 @@
 ---
 name: dependency-selection
-description: Use when choosing which action or reusable workflow a workflow should depend on.
+description: "Use when adding, changing or reviewing a uses: line in a GitHub Actions workflow or action, choosing which action or reusable workflow to depend on."
 ---
 
 # Choosing actions

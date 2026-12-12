@@ -1,6 +1,6 @@
 ---
 name: review-comments
-description: Use when posting inline review findings on a pull request.
+description: Use when posting review findings as inline comments on a pull request.
 ---
 
 # Review comments

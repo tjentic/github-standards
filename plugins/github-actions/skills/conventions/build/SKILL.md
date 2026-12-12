@@ -1,6 +1,6 @@
 ---
 name: build
-description: Use when choosing a workflow's runner, where it gets toolchain versions, or how it caches dependencies.
+description: Use when writing, changing or reviewing a GitHub Actions job's runs-on, setup actions, toolchain versions or caching.
 ---
 
 # GitHub Actions build
