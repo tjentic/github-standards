@@ -1,6 +1,6 @@
 ---
 name: testing
-description: Use when editing any GitHub Actions workflow, or writing or reviewing its test jobs, the artifacts they upload, or the linting of workflow files with actionlint or zizmor.
+description: Use when editing or reviewing any GitHub Actions workflow, its test jobs or uploaded artifacts, or the linting of workflow files with actionlint or zizmor.
 ---
 
 # GitHub Actions testing
