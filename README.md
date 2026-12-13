@@ -33,7 +33,7 @@ flowchart TB
 ## Using the conventions
 
 Select the plugins a project needs with plugin-template's `repo-standards` command, run from a
-[plugin-template](https://github.com/tjentic/plugin-template#set-up-a-repository) checkout:
+[plugin-template](https://github.com/tommystandards/plugin-template#set-up-a-repository) checkout:
 
 ```sh
 uv run --locked repo-standards apply /path/to/project --select github --select github-actions
@@ -78,7 +78,7 @@ pinned to a full commit SHA of this repository:
 jobs:
   workflows:
     name: Check workflows
-    uses: tjentic/github-standards/.github/workflows/check-workflows.yml@<commit SHA>
+    uses: tommystandards/github-standards/.github/workflows/check-workflows.yml@<commit SHA>
 ```
 
 Record an exception in the project's `.github/zizmor.yml` or `.github/actionlint.yaml`, with its reason.
@@ -86,12 +86,12 @@ Record an exception in the project's `.github/zizmor.yml` or `.github/actionlint
 ## What this repository doesn't hold
 
 - What a pull-request description contains, and the generic review procedure, are in
-  [dev-standards](https://github.com/tjentic/dev-standards).
+  [dev-standards](https://github.com/tommystandards/dev-standards).
 - Creating, merging and watching pull requests is TJentic's code, not a skill.
 
 ## Layout
 
 This repository follows the
-[publisher layout](https://github.com/tjentic/plugin-template#how-a-publisher-is-laid-out). The two
+[publisher layout](https://github.com/tommystandards/plugin-template#how-a-publisher-is-laid-out). The two
 plugins live at `plugins/github/` and `plugins/github-actions/`, and each lists its `skills/conventions/`
 folder in both manifests. Contributor instructions are in [AGENTS.md](AGENTS.md).
